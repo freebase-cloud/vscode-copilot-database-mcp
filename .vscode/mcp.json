@@ -1,0 +1,16 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "freebase-token",
+      "description": "freebase.cloud MCP token (Settings -> MCP -> New Token)",
+      "password": true
+    }
+  ],
+  "servers": {
+    "lending": {
+      "type": "http",
+      "url": "https://freebase.cloud/api/mcp/${input:freebase-token}"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# GitHub repo metadata for freebase-cloud/vscode-copilot-database-mcp
+
+DESCRIPTION (About field / Google title tag):
+VS Code Copilot database MCP — add a free cloud database to GitHub Copilot agent mode via mcp.json
+
+HOMEPAGE:
+https://freebase.cloud
+
+TOPICS (11):
+vscode
+github-copilot
+copilot
+mcp
+mcp-server
+database
+free-database
+postgres
+mongodb
+ai-coding
+model-context-protocol

@@ -1,0 +1,26 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "lending-dev-token",
+      "description": "freebase.cloud MCP token for the dev database",
+      "password": true
+    },
+    {
+      "type": "promptString",
+      "id": "lending-staging-token",
+      "description": "freebase.cloud MCP token for the staging database",
+      "password": true
+    }
+  ],
+  "servers": {
+    "lending-dev": {
+      "type": "http",
+      "url": "https://freebase.cloud/api/mcp/${input:lending-dev-token}"
+    },
+    "lending-staging": {
+      "type": "http",
+      "url": "https://freebase.cloud/api/mcp/${input:lending-staging-token}"
+    }
+  }
+}
